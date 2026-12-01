@@ -1,0 +1,3374 @@
+{
+  "3HPOD0": {
+    "count": 16,
+    "qty": 40
+  },
+  "ABAI00": {
+    "count": 12,
+    "qty": 10
+  },
+  "ABEO99": {
+    "count": 3,
+    "qty": 40
+  },
+  "ABIO02": {
+    "count": 14,
+    "qty": 290
+  },
+  "ABRO00": {
+    "count": 2,
+    "qty": 20
+  },
+  "ACAO14": {
+    "count": 215,
+    "qty": 2900
+  },
+  "ACAO96": {
+    "count": 9,
+    "qty": 80
+  },
+  "ACEI04": {
+    "count": 1,
+    "qty": 10
+  },
+  "ACEO06": {
+    "count": 35,
+    "qty": 80
+  },
+  "ACEO20": {
+    "count": 419,
+    "qty": 2730
+  },
+  "ACEO25": {
+    "count": 1096,
+    "qty": 9100
+  },
+  "ACEO26": {
+    "count": 432,
+    "qty": 2410
+  },
+  "ACTO01": {
+    "count": 5,
+    "qty": 10
+  },
+  "ACYE05": {
+    "count": 5,
+    "qty": 10
+  },
+  "ACYE08": {
+    "count": 21,
+    "qty": 10
+  },
+  "ADAE01": {
+    "count": 78,
+    "qty": 20
+  },
+  "ADAI00": {
+    "count": 3,
+    "qty": 10
+  },
+  "ADAI02": {
+    "count": 3,
+    "qty": 10
+  },
+  "ADAO47": {
+    "count": 36,
+    "qty": 150
+  },
+  "AESO00": {
+    "count": 294,
+    "qty": 2320
+  },
+  "AFAO00": {
+    "count": 3,
+    "qty": 20
+  },
+  "AFLI00": {
+    "count": 45,
+    "qty": 10
+  },
+  "AGOO00": {
+    "count": 22,
+    "qty": 140
+  },
+  "AKII91": {
+    "count": 1,
+    "qty": 10
+  },
+  "AKIO05": {
+    "count": 178,
+    "qty": 1930
+  },
+  "ALBI12": {
+    "count": 3,
+    "qty": 10
+  },
+  "ALCO00": {
+    "count": 3,
+    "qty": 120
+  },
+  "ALFI72": {
+    "count": 115,
+    "qty": 30
+  },
+  "ALLO13": {
+    "count": 141,
+    "qty": 1090
+  },
+  "ALOI01": {
+    "count": 18,
+    "qty": 10
+  },
+  "ALOI02": {
+    "count": 4,
+    "qty": 10
+  },
+  "ALPO08": {
+    "count": 1161,
+    "qty": 9050
+  },
+  "AMAO02": {
+    "count": 54,
+    "qty": 520
+  },
+  "AMII42": {
+    "count": 529,
+    "qty": 130
+  },
+  "AMIO09": {
+    "count": 192,
+    "qty": 1480
+  },
+  "AMIO12": {
+    "count": 275,
+    "qty": 1650
+  },
+  "AMIO17": {
+    "count": 14,
+    "qty": 240
+  },
+  "AMKI12": {
+    "count": 110,
+    "qty": 30
+  },
+  "AMLO03": {
+    "count": 305,
+    "qty": 2040
+  },
+  "AMLO15": {
+    "count": 1479,
+    "qty": 11150
+  },
+  "AMLO18": {
+    "count": 1032,
+    "qty": 7920
+  },
+  "AMLO19": {
+    "count": 219,
+    "qty": 1640
+  },
+  "AMLO30": {
+    "count": 360,
+    "qty": 2450
+  },
+  "AMLO31": {
+    "count": 464,
+    "qty": 3390
+  },
+  "AMLO41": {
+    "count": 97,
+    "qty": 870
+  },
+  "AMOO00": {
+    "count": 281,
+    "qty": 920
+  },
+  "AMOO10": {
+    "count": 161,
+    "qty": 550
+  },
+  "AMPI17": {
+    "count": 1,
+    "qty": 10
+  },
+  "AMXO12": {
+    "count": 514,
+    "qty": 3670
+  },
+  "ANAO09": {
+    "count": 21,
+    "qty": 120
+  },
+  "ANAO14": {
+    "count": 3,
+    "qty": 50
+  },
+  "ANDE01": {
+    "count": 1,
+    "qty": 10
+  },
+  "ANEO05": {
+    "count": 139,
+    "qty": 1340
+  },
+  "ANPO00": {
+    "count": 35,
+    "qty": 300
+  },
+  "ANTE01": {
+    "count": 19,
+    "qty": 90
+  },
+  "ANTO11": {
+    "count": 258,
+    "qty": 1060
+  },
+  "APAO00": {
+    "count": 6,
+    "qty": 160
+  },
+  "APIO00": {
+    "count": 62,
+    "qty": 570
+  },
+  "APRO03": {
+    "count": 10,
+    "qty": 130
+  },
+  "APRO05": {
+    "count": 7,
+    "qty": 10
+  },
+  "APRO10": {
+    "count": 5,
+    "qty": 10
+  },
+  "AQ-I00": {
+    "count": 58,
+    "qty": 20
+  },
+  "ARII01": {
+    "count": 47,
+    "qty": 20
+  },
+  "ARIO17": {
+    "count": 37,
+    "qty": 220
+  },
+  "ARIO25": {
+    "count": 24,
+    "qty": 180
+  },
+  "AS1O00": {
+    "count": 6,
+    "qty": 30
+  },
+  "ASAO07": {
+    "count": 3236,
+    "qty": 21140
+  },
+  "ASCO99": {
+    "count": 1,
+    "qty": 20
+  },
+  "ATOO27": {
+    "count": 1494,
+    "qty": 8340
+  },
+  "ATOO47": {
+    "count": 408,
+    "qty": 2340
+  },
+  "ATOO49": {
+    "count": 564,
+    "qty": 3290
+  },
+  "ATRE08": {
+    "count": 50,
+    "qty": 310
+  },
+  "ATRE13": {
+    "count": 23,
+    "qty": 10
+  },
+  "ATRE17": {
+    "count": 1,
+    "qty": 10
+  },
+  "ATRE29": {
+    "count": 19,
+    "qty": 10
+  },
+  "ATRE98": {
+    "count": 9,
+    "qty": 10
+  },
+  "ATRI02": {
+    "count": 16,
+    "qty": 10
+  },
+  "ATRI06": {
+    "count": 47,
+    "qty": 10
+  },
+  "AUGO11": {
+    "count": 2,
+    "qty": 10
+  },
+  "AVEI01": {
+    "count": 20,
+    "qty": 10
+  },
+  "AZEE01": {
+    "count": 14,
+    "qty": 10
+  },
+  "AZEE09": {
+    "count": 32,
+    "qty": 10
+  },
+  "AZUE00": {
+    "count": 4,
+    "qty": 10
+  },
+  "BACO12": {
+    "count": 258,
+    "qty": 3580
+  },
+  "BAKO00": {
+    "count": 63,
+    "qty": 460
+  },
+  "BALI01": {
+    "count": 1,
+    "qty": 10
+  },
+  "BALI03": {
+    "count": 8,
+    "qty": 60
+  },
+  "BALI05": {
+    "count": 13,
+    "qty": 190
+  },
+  "BALI9E": {
+    "count": 2,
+    "qty": 70
+  },
+  "BALI9F": {
+    "count": 2,
+    "qty": 30
+  },
+  "BALI9G": {
+    "count": 1,
+    "qty": 10
+  },
+  "BALO01": {
+    "count": 15,
+    "qty": 10
+  },
+  "BARO94": {
+    "count": 1,
+    "qty": 10
+  },
+  "BCGI99": {
+    "count": 19,
+    "qty": 10
+  },
+  "BECE06": {
+    "count": 75,
+    "qty": 20
+  },
+  "BECE08": {
+    "count": 31,
+    "qty": 10
+  },
+  "BEMO99": {
+    "count": 3,
+    "qty": 30
+  },
+  "BENE00": {
+    "count": 8,
+    "qty": 10
+  },
+  "BENE05": {
+    "count": 24,
+    "qty": 10
+  },
+  "BENE08": {
+    "count": 2,
+    "qty": 10
+  },
+  "BETE04": {
+    "count": 60,
+    "qty": 20
+  },
+  "BETO23": {
+    "count": 369,
+    "qty": 2310
+  },
+  "BETO28": {
+    "count": 773,
+    "qty": 4590
+  },
+  "BEVE00": {
+    "count": 104,
+    "qty": 30
+  },
+  "BEVI00": {
+    "count": 34,
+    "qty": 10
+  },
+  "BEVI01": {
+    "count": 26,
+    "qty": 10
+  },
+  "BEXI00": {
+    "count": 5,
+    "qty": 10
+  },
+  "BEYI99": {
+    "count": 2,
+    "qty": 10
+  },
+  "BFLI01": {
+    "count": 2,
+    "qty": 10
+  },
+  "BICO09": {
+    "count": 22,
+    "qty": 140
+  },
+  "BIDO00": {
+    "count": 12,
+    "qty": 130
+  },
+  "BI-E21": {
+    "count": 35,
+    "qty": 20
+  },
+  "BI-E36": {
+    "count": 55,
+    "qty": 20
+  },
+  "BIFE10": {
+    "count": 38,
+    "qty": 20
+  },
+  "BIKO00": {
+    "count": 69,
+    "qty": 440
+  },
+  "BIME00": {
+    "count": 37,
+    "qty": 230
+  },
+  "BIOO09": {
+    "count": 35,
+    "qty": 260
+  },
+  "BISE01": {
+    "count": 58,
+    "qty": 520
+  },
+  "BISO07": {
+    "count": 195,
+    "qty": 1500
+  },
+  "BISO15": {
+    "count": 1059,
+    "qty": 7780
+  },
+  "BNGO99": {
+    "count": 5,
+    "qty": 30
+  },
+  "BOCO00": {
+    "count": 528,
+    "qty": 230
+  },
+  "BOOI00": {
+    "count": 22,
+    "qty": 10
+  },
+  "BORI02": {
+    "count": 5,
+    "qty": 10
+  },
+  "BOSI01": {
+    "count": 51,
+    "qty": 20
+  },
+  "BOWO00": {
+    "count": 74,
+    "qty": 40
+  },
+  "BREO03": {
+    "count": 7,
+    "qty": 50
+  },
+  "BRIE03": {
+    "count": 64,
+    "qty": 160
+  },
+  "BRIE05": {
+    "count": 157,
+    "qty": 50
+  },
+  "BROO01": {
+    "count": 133,
+    "qty": 1030
+  },
+  "BROO26": {
+    "count": 148,
+    "qty": 70
+  },
+  "BSSE01": {
+    "count": 11,
+    "qty": 10
+  },
+  "BUDE01": {
+    "count": 102,
+    "qty": 30
+  },
+  "BUPI02": {
+    "count": 4,
+    "qty": 10
+  },
+  "BUPO07": {
+    "count": 32,
+    "qty": 250
+  },
+  "BUSI07": {
+    "count": 30,
+    "qty": 10
+  },
+  "BUTO04": {
+    "count": 89,
+    "qty": 30
+  },
+  "CABO02": {
+    "count": 11,
+    "qty": 20
+  },
+  "CABO03": {
+    "count": 1,
+    "qty": 10
+  },
+  "CADO00": {
+    "count": 236,
+    "qty": 1530
+  },
+  "CAGO00": {
+    "count": 119,
+    "qty": 800
+  },
+  "CALO07": {
+    "count": 827,
+    "qty": 9020
+  },
+  "CALO30": {
+    "count": 209,
+    "qty": 5380
+  },
+  "CANE09": {
+    "count": 50,
+    "qty": 80
+  },
+  "CANO00": {
+    "count": 58,
+    "qty": 390
+  },
+  "CAPO27": {
+    "count": 72,
+    "qty": 470
+  },
+  "CAPO31": {
+    "count": 42,
+    "qty": 510
+  },
+  "CAPO36": {
+    "count": 22,
+    "qty": 160
+  },
+  "CARE02": {
+    "count": 97,
+    "qty": 30
+  },
+  "CARI02": {
+    "count": 28,
+    "qty": 10
+  },
+  "CARI95": {
+    "count": 1,
+    "qty": 10
+  },
+  "CARO38": {
+    "count": 269,
+    "qty": 2010
+  },
+  "CB-E00": {
+    "count": 19,
+    "qty": 30
+  },
+  "CEFI08": {
+    "count": 6,
+    "qty": 10
+  },
+  "CEFI38": {
+    "count": 5,
+    "qty": 10
+  },
+  "CEFI72": {
+    "count": 1,
+    "qty": 10
+  },
+  "CEFO17": {
+    "count": 434,
+    "qty": 3160
+  },
+  "CELO03": {
+    "count": 1841,
+    "qty": 10910
+  },
+  "CENE03": {
+    "count": 58,
+    "qty": 20
+  },
+  "CEPO07": {
+    "count": 351,
+    "qty": 4160
+  },
+  "CERO26": {
+    "count": 2,
+    "qty": 20
+  },
+  "CETI01": {
+    "count": 16,
+    "qty": 10
+  },
+  "CEVO00": {
+    "count": 46,
+    "qty": 410
+  },
+  "CEXO20": {
+    "count": 723,
+    "qty": 2340
+  },
+  "CEZI32": {
+    "count": 66,
+    "qty": 20
+  },
+  "CHEO99": {
+    "count": 9,
+    "qty": 10
+  },
+  "CHLO12": {
+    "count": 47,
+    "qty": 320
+  },
+  "CHLO24": {
+    "count": 1,
+    "qty": 10
+  },
+  "CILO07": {
+    "count": 139,
+    "qty": 1430
+  },
+  "CIMO28": {
+    "count": 1470,
+    "qty": 10690
+  },
+  "CINO05": {
+    "count": 5,
+    "qty": 40
+  },
+  "CIPO20": {
+    "count": 124,
+    "qty": 490
+  },
+  "CISI04": {
+    "count": 25,
+    "qty": 10
+  },
+  "CLEE08": {
+    "count": 135,
+    "qty": 40
+  },
+  "CLEI02": {
+    "count": 12,
+    "qty": 10
+  },
+  "CLEI08": {
+    "count": 1,
+    "qty": 10
+  },
+  "CLOE19": {
+    "count": 861,
+    "qty": 420
+  },
+  "CLOE25": {
+    "count": 144,
+    "qty": 50
+  },
+  "CLOE29": {
+    "count": 40,
+    "qty": 10
+  },
+  "CLOO16": {
+    "count": 22,
+    "qty": 310
+  },
+  "CLOO25": {
+    "count": 726,
+    "qty": 4630
+  },
+  "CLOO43": {
+    "count": 5,
+    "qty": 20
+  },
+  "CMTO11": {
+    "count": 73,
+    "qty": 540
+  },
+  "COAO01": {
+    "count": 153,
+    "qty": 1090
+  },
+  "CODO70": {
+    "count": 8,
+    "qty": 40
+  },
+  "COLO05": {
+    "count": 378,
+    "qty": 2320
+  },
+  "COMO06": {
+    "count": 1,
+    "qty": 20
+  },
+  "CONO00": {
+    "count": 1781,
+    "qty": 9910
+  },
+  "CONO04": {
+    "count": 60,
+    "qty": 330
+  },
+  "CONO07": {
+    "count": 6,
+    "qty": 40
+  },
+  "CORO03": {
+    "count": 26,
+    "qty": 230
+  },
+  "COVO02": {
+    "count": 494,
+    "qty": 3120
+  },
+  "CREO02": {
+    "count": 325,
+    "qty": 2060
+  },
+  "CTMO04": {
+    "count": 660,
+    "qty": 4010
+  },
+  "CYAE01": {
+    "count": 159,
+    "qty": 40
+  },
+  "CYCI00": {
+    "count": 1,
+    "qty": 10
+  },
+  "CYPO03": {
+    "count": 656,
+    "qty": 2410
+  },
+  "CYTO90": {
+    "count": 1,
+    "qty": 10
+  },
+  "DABO00": {
+    "count": 79,
+    "qty": 1020
+  },
+  "DABO01": {
+    "count": 35,
+    "qty": 500
+  },
+  "DAPO01": {
+    "count": 512,
+    "qty": 3140
+  },
+  "DAPO04": {
+    "count": 1,
+    "qty": 10
+  },
+  "DARI02": {
+    "count": 692,
+    "qty": 220
+  },
+  "DARO00": {
+    "count": 5,
+    "qty": 150
+  },
+  "DASO01": {
+    "count": 3,
+    "qty": 30
+  },
+  "DASO02": {
+    "count": 11,
+    "qty": 110
+  },
+  "DDAO01": {
+    "count": 198,
+    "qty": 1090
+  },
+  "DDAO02": {
+    "count": 208,
+    "qty": 1300
+  },
+  "DECE00": {
+    "count": 76,
+    "qty": 20
+  },
+  "DEFO02": {
+    "count": 14,
+    "qty": 70
+  },
+  "DELO00": {
+    "count": 2,
+    "qty": 20
+  },
+  "DENI00": {
+    "count": 111,
+    "qty": 30
+  },
+  "DENI90": {
+    "count": 15,
+    "qty": 10
+  },
+  "DENI98": {
+    "count": 32,
+    "qty": 10
+  },
+  "DEPO00": {
+    "count": 134,
+    "qty": 1460
+  },
+  "DEPO08": {
+    "count": 157,
+    "qty": 1590
+  },
+  "DERI70": {
+    "count": 5,
+    "qty": 10
+  },
+  "DEUO99": {
+    "count": 2,
+    "qty": 20
+  },
+  "DEXI05": {
+    "count": 332,
+    "qty": 80
+  },
+  "DEXI99": {
+    "count": 5,
+    "qty": 10
+  },
+  "DEXO09": {
+    "count": 116,
+    "qty": 200
+  },
+  "DEXO12": {
+    "count": 31,
+    "qty": 150
+  },
+  "DEXO13": {
+    "count": 227,
+    "qty": 1440
+  },
+  "DHAO08": {
+    "count": 644,
+    "qty": 4620
+  },
+  "DIAI08": {
+    "count": 2,
+    "qty": 60
+  },
+  "DIAI14": {
+    "count": 1,
+    "qty": 10
+  },
+  "DIAO29": {
+    "count": 100,
+    "qty": 830
+  },
+  "DIAO36": {
+    "count": 84,
+    "qty": 1560
+  },
+  "DIEO00": {
+    "count": 24,
+    "qty": 160
+  },
+  "DIFO07": {
+    "count": 14,
+    "qty": 220
+  },
+  "DIGI01": {
+    "count": 2,
+    "qty": 10
+  },
+  "DIGO04": {
+    "count": 44,
+    "qty": 150
+  },
+  "DIHO03": {
+    "count": 1,
+    "qty": 30
+  },
+  "DILO04": {
+    "count": 221,
+    "qty": 2380
+  },
+  "DILO05": {
+    "count": 117,
+    "qty": 850
+  },
+  "DIMO21": {
+    "count": 998,
+    "qty": 10820
+  },
+  "DINO00": {
+    "count": 59,
+    "qty": 30
+  },
+  "DIOO01": {
+    "count": 170,
+    "qty": 820
+  },
+  "DIOO02": {
+    "count": 354,
+    "qty": 4270
+  },
+  "DIPO01": {
+    "count": 35,
+    "qty": 670
+  },
+  "DOCI09": {
+    "count": 16,
+    "qty": 10
+  },
+  "DOGO13": {
+    "count": 68,
+    "qty": 1140
+  },
+  "DOGO39": {
+    "count": 273,
+    "qty": 2910
+  },
+  "DOLO05": {
+    "count": 1698,
+    "qty": 14620
+  },
+  "DOME01": {
+    "count": 2,
+    "qty": 10
+  },
+  "DOMO02": {
+    "count": 10,
+    "qty": 10
+  },
+  "DONO00": {
+    "count": 208,
+    "qty": 1060
+  },
+  "DONO03": {
+    "count": 149,
+    "qty": 890
+  },
+  "DORI05": {
+    "count": 69,
+    "qty": 20
+  },
+  "DOVO00": {
+    "count": 39,
+    "qty": 290
+  },
+  "DOXI00": {
+    "count": 1,
+    "qty": 10
+  },
+  "DOXI01": {
+    "count": 1,
+    "qty": 10
+  },
+  "DOXO17": {
+    "count": 305,
+    "qty": 2210
+  },
+  "DOXO18": {
+    "count": 336,
+    "qty": 1500
+  },
+  "DRIO00": {
+    "count": 52,
+    "qty": 30
+  },
+  "DROI00": {
+    "count": 1,
+    "qty": 10
+  },
+  "DROO00": {
+    "count": 7,
+    "qty": 50
+  },
+  "DULO13": {
+    "count": 17,
+    "qty": 100
+  },
+  "DUPI01": {
+    "count": 14,
+    "qty": 10
+  },
+  "DURI99": {
+    "count": 12,
+    "qty": 10
+  },
+  "DUTO01": {
+    "count": 183,
+    "qty": 1180
+  },
+  "DUTO03": {
+    "count": 338,
+    "qty": 2420
+  },
+  "DYNI00": {
+    "count": 2,
+    "qty": 10
+  },
+  "ECOE12": {
+    "count": 392,
+    "qty": 140
+  },
+  "EDOO01": {
+    "count": 155,
+    "qty": 870
+  },
+  "EDOO02": {
+    "count": 169,
+    "qty": 830
+  },
+  "EDUO99": {
+    "count": 1,
+    "qty": 10
+  },
+  "EMBO03": {
+    "count": 22,
+    "qty": 120
+  },
+  "EM-O14": {
+    "count": 48,
+    "qty": 450
+  },
+  "EMPO00": {
+    "count": 281,
+    "qty": 1760
+  },
+  "EMPO01": {
+    "count": 685,
+    "qty": 4000
+  },
+  "ENTO00": {
+    "count": 12,
+    "qty": 220
+  },
+  "ENTO05": {
+    "count": 86,
+    "qty": 540
+  },
+  "ENTO17": {
+    "count": 15,
+    "qty": 100
+  },
+  "ENVI01": {
+    "count": 6,
+    "qty": 10
+  },
+  "ENZO04": {
+    "count": 20,
+    "qty": 470
+  },
+  "EPCO00": {
+    "count": 3,
+    "qty": 30
+  },
+  "EPHI03": {
+    "count": 14,
+    "qty": 10
+  },
+  "EPII02": {
+    "count": 14,
+    "qty": 10
+  },
+  "ERGI05": {
+    "count": 1,
+    "qty": 10
+  },
+  "ERGO06": {
+    "count": 5,
+    "qty": 10
+  },
+  "ERGO07": {
+    "count": 50,
+    "qty": 520
+  },
+  "ERII00": {
+    "count": 9,
+    "qty": 10
+  },
+  "ERLO06": {
+    "count": 2,
+    "qty": 10
+  },
+  "ERTI01": {
+    "count": 19,
+    "qty": 10
+  },
+  "ESCO05": {
+    "count": 367,
+    "qty": 1970
+  },
+  "ESOI03": {
+    "count": 5,
+    "qty": 10
+  },
+  "ETAI00": {
+    "count": 11,
+    "qty": 20
+  },
+  "ETAI03": {
+    "count": 22,
+    "qty": 20
+  },
+  "ETOO02": {
+    "count": 650,
+    "qty": 4800
+  },
+  "ETOO10": {
+    "count": 29,
+    "qty": 210
+  },
+  "EURO02": {
+    "count": 1271,
+    "qty": 9130
+  },
+  "EVAE00": {
+    "count": 14,
+    "qty": 10
+  },
+  "EVOI00": {
+    "count": 1,
+    "qty": 10
+  },
+  "EXEE00": {
+    "count": 112,
+    "qty": 50
+  },
+  "EXEE01": {
+    "count": 31,
+    "qty": 20
+  },
+  "EXEE02": {
+    "count": 22,
+    "qty": 140
+  },
+  "EXEO01": {
+    "count": 64,
+    "qty": 520
+  },
+  "EXEO04": {
+    "count": 12,
+    "qty": 80
+  },
+  "EXTI01": {
+    "count": 1,
+    "qty": 10
+  },
+  "FARI00": {
+    "count": 22,
+    "qty": 10
+  },
+  "FASID0": {
+    "count": 1,
+    "qty": 10
+  },
+  "FEBO01": {
+    "count": 819,
+    "qty": 3130
+  },
+  "FE-I03": {
+    "count": 69,
+    "qty": 50
+  },
+  "FENE75": {
+    "count": 37,
+    "qty": 50
+  },
+  "FENE77": {
+    "count": 13,
+    "qty": 20
+  },
+  "FENE99": {
+    "count": 101,
+    "qty": 30
+  },
+  "FENI71": {
+    "count": 142,
+    "qty": 50
+  },
+  "FENO05": {
+    "count": 451,
+    "qty": 3100
+  },
+  "FEPO00": {
+    "count": 364,
+    "qty": 2500
+  },
+  "FEXO12": {
+    "count": 1436,
+    "qty": 9640
+  },
+  "FILI03": {
+    "count": 3,
+    "qty": 10
+  },
+  "FINO04": {
+    "count": 299,
+    "qty": 1720
+  },
+  "FINO07": {
+    "count": 59,
+    "qty": 310
+  },
+  "FLEO09": {
+    "count": 36,
+    "qty": 290
+  },
+  "FLUE08": {
+    "count": 750,
+    "qty": 2000
+  },
+  "FLUE16": {
+    "count": 34,
+    "qty": 10
+  },
+  "FLUE17": {
+    "count": 116,
+    "qty": 30
+  },
+  "FLUE23": {
+    "count": 229,
+    "qty": 60
+  },
+  "FLUE30": {
+    "count": 114,
+    "qty": 40
+  },
+  "FLUI99": {
+    "count": 7,
+    "qty": 10
+  },
+  "FLUO06": {
+    "count": 352,
+    "qty": 2730
+  },
+  "FLUO34": {
+    "count": 640,
+    "qty": 4790
+  },
+  "FLUO54": {
+    "count": 13,
+    "qty": 210
+  },
+  "FLUO64": {
+    "count": 186,
+    "qty": 1390
+  },
+  "FLUO66": {
+    "count": 427,
+    "qty": 3970
+  },
+  "FOLO01": {
+    "count": 607,
+    "qty": 3500
+  },
+  "FOSO01": {
+    "count": 107,
+    "qty": 100
+  },
+  "FRAE00": {
+    "count": 65,
+    "qty": 30
+  },
+  "FREO00": {
+    "count": 338,
+    "qty": 3420
+  },
+  "FRUO99": {
+    "count": 7,
+    "qty": 20
+  },
+  "FURI01": {
+    "count": 43,
+    "qty": 10
+  },
+  "FUSE12": {
+    "count": 196,
+    "qty": 60
+  },
+  "FUSO03": {
+    "count": 12,
+    "qty": 120
+  },
+  "FYCO00": {
+    "count": 6,
+    "qty": 50
+  },
+  "G05I06": {
+    "count": 37,
+    "qty": 10
+  },
+  "G05I11": {
+    "count": 33,
+    "qty": 10
+  },
+  "G05I18": {
+    "count": 6,
+    "qty": 10
+  },
+  "G10I04": {
+    "count": 1,
+    "qty": 10
+  },
+  "G50I03": {
+    "count": 96,
+    "qty": 30
+  },
+  "GABO00": {
+    "count": 379,
+    "qty": 3990
+  },
+  "GABO10": {
+    "count": 64,
+    "qty": 470
+  },
+  "GALO06": {
+    "count": 53,
+    "qty": 400
+  },
+  "GASO14": {
+    "count": 221,
+    "qty": 1740
+  },
+  "GELI02": {
+    "count": 1,
+    "qty": 10
+  },
+  "GEMI06": {
+    "count": 32,
+    "qty": 20
+  },
+  "GEMI07": {
+    "count": 2,
+    "qty": 10
+  },
+  "GEMI11": {
+    "count": 20,
+    "qty": 10
+  },
+  "GENE04": {
+    "count": 96,
+    "qty": 30
+  },
+  "GINO04": {
+    "count": 472,
+    "qty": 6090
+  },
+  "GI-O01": {
+    "count": 116,
+    "qty": 60
+  },
+  "GLIO11": {
+    "count": 718,
+    "qty": 7270
+  },
+  "GLMO01": {
+    "count": 57,
+    "qty": 720
+  },
+  "GLUI04": {
+    "count": 1,
+    "qty": 10
+  },
+  "GLUO29": {
+    "count": 42,
+    "qty": 350
+  },
+  "GLXO00": {
+    "count": 610,
+    "qty": 4000
+  },
+  "GLYE01": {
+    "count": 14,
+    "qty": 20
+  },
+  "GLYI17": {
+    "count": 52,
+    "qty": 20
+  },
+  "GM-I30": {
+    "count": 34,
+    "qty": 10
+  },
+  "GOLI00": {
+    "count": 4,
+    "qty": 10
+  },
+  "GOLO00": {
+    "count": 4,
+    "qty": 50
+  },
+  "GOSI00": {
+    "count": 1,
+    "qty": 10
+  },
+  "GRAI05": {
+    "count": 80,
+    "qty": 10
+  },
+  "GRIO02": {
+    "count": 169,
+    "qty": 1670
+  },
+  "GS-I23": {
+    "count": 2,
+    "qty": 10
+  },
+  "HALI07": {
+    "count": 24,
+    "qty": 10
+  },
+  "HALI09": {
+    "count": 2,
+    "qty": 10
+  },
+  "HALO00": {
+    "count": 144,
+    "qty": 1150
+  },
+  "HALO39": {
+    "count": 22,
+    "qty": 170
+  },
+  "HBVI01": {
+    "count": 32,
+    "qty": 10
+  },
+  "HD-I03": {
+    "count": 3180,
+    "qty": 1470
+  },
+  "HEPE00": {
+    "count": 234,
+    "qty": 70
+  },
+  "HEPI11": {
+    "count": 2,
+    "qty": 10
+  },
+  "HEPI13": {
+    "count": 11,
+    "qty": 10
+  },
+  "HEPI15": {
+    "count": 40,
+    "qty": 20
+  },
+  "HERI01": {
+    "count": 1,
+    "qty": 10
+  },
+  "HERI02": {
+    "count": 2,
+    "qty": 10
+  },
+  "HERO00": {
+    "count": 189,
+    "qty": 2350
+  },
+  "HERO06": {
+    "count": 117,
+    "qty": 1030
+  },
+  "HISO00": {
+    "count": 32,
+    "qty": 80
+  },
+  "HIVO03": {
+    "count": 4,
+    "qty": 30
+  },
+  "HIVO05": {
+    "count": 18,
+    "qty": 80
+  },
+  "HPVI00": {
+    "count": 27,
+    "qty": 10
+  },
+  "HYDE09": {
+    "count": 69,
+    "qty": 30
+  },
+  "HYDI07": {
+    "count": 74,
+    "qty": 10
+  },
+  "HYDO01": {
+    "count": 26,
+    "qty": 240
+  },
+  "HYDO02": {
+    "count": 356,
+    "qty": 3750
+  },
+  "HYDO04": {
+    "count": 124,
+    "qty": 670
+  },
+  "HYOO01": {
+    "count": 22,
+    "qty": 230
+  },
+  "HYOO08": {
+    "count": 201,
+    "qty": 1080
+  },
+  "HYTO09": {
+    "count": 264,
+    "qty": 1920
+  },
+  "IBRO00": {
+    "count": 8,
+    "qty": 30
+  },
+  "IMAO02": {
+    "count": 4,
+    "qty": 140
+  },
+  "IMAO03": {
+    "count": 6,
+    "qty": 20
+  },
+  "IMII07": {
+    "count": 4,
+    "qty": 10
+  },
+  "IMIO00": {
+    "count": 104,
+    "qty": 770
+  },
+  "IMIO06": {
+    "count": 184,
+    "qty": 1300
+  },
+  "IMMO01": {
+    "count": 24,
+    "qty": 130
+  },
+  "IMOO02": {
+    "count": 892,
+    "qty": 5900
+  },
+  "IMUO00": {
+    "count": 113,
+    "qty": 650
+  },
+  "INDE08": {
+    "count": 116,
+    "qty": 30
+  },
+  "INDE28": {
+    "count": 31,
+    "qty": 10
+  },
+  "INDO03": {
+    "count": 797,
+    "qty": 9890
+  },
+  "INSI13": {
+    "count": 250,
+    "qty": 170
+  },
+  "INSI14": {
+    "count": 278,
+    "qty": 270
+  },
+  "INSI16": {
+    "count": 179,
+    "qty": 70
+  },
+  "INSI17": {
+    "count": 223,
+    "qty": 90
+  },
+  "INSI18": {
+    "count": 5,
+    "qty": 10
+  },
+  "INSI19": {
+    "count": 253,
+    "qty": 210
+  },
+  "IODI00": {
+    "count": 11,
+    "qty": 10
+  },
+  "IOPI00": {
+    "count": 35,
+    "qty": 10
+  },
+  "IRII09": {
+    "count": 10,
+    "qty": 10
+  },
+  "ISOI05": {
+    "count": 22,
+    "qty": 10
+  },
+  "ISOO11": {
+    "count": 320,
+    "qty": 2990
+  },
+  "ISOO15": {
+    "count": 106,
+    "qty": 620
+  },
+  "ISOO19": {
+    "count": 7,
+    "qty": 120
+  },
+  "ITRO01": {
+    "count": 35,
+    "qty": 210
+  },
+  "IVAO00": {
+    "count": 34,
+    "qty": 340
+  },
+  "IVEO00": {
+    "count": 16,
+    "qty": 30
+  },
+  "IXEI00": {
+    "count": 10,
+    "qty": 10
+  },
+  "KALO00": {
+    "count": 112,
+    "qty": 760
+  },
+  "KBTO00": {
+    "count": 6,
+    "qty": 20
+  },
+  "KCLO01": {
+    "count": 69,
+    "qty": 500
+  },
+  "KENE11": {
+    "count": 109,
+    "qty": 30
+  },
+  "KERO01": {
+    "count": 100,
+    "qty": 610
+  },
+  "KETE01": {
+    "count": 78,
+    "qty": 20
+  },
+  "KETI32": {
+    "count": 171,
+    "qty": 50
+  },
+  "KETO03": {
+    "count": 19,
+    "qty": 290
+  },
+  "KETO24": {
+    "count": 52,
+    "qty": 420
+  },
+  "KEYI90": {
+    "count": 43,
+    "qty": 10
+  },
+  "KLAO07": {
+    "count": 128,
+    "qty": 590
+  },
+  "LABO00": {
+    "count": 158,
+    "qty": 1840
+  },
+  "LACO18": {
+    "count": 140,
+    "qty": 100
+  },
+  "LAMO07": {
+    "count": 24,
+    "qty": 230
+  },
+  "LAMO08": {
+    "count": 111,
+    "qty": 980
+  },
+  "LANO01": {
+    "count": 191,
+    "qty": 1160
+  },
+  "LANO22": {
+    "count": 8,
+    "qty": 100
+  },
+  "LASO02": {
+    "count": 637,
+    "qty": 3380
+  },
+  "LATE04": {
+    "count": 58,
+    "qty": 20
+  },
+  "LEFO00": {
+    "count": 26,
+    "qty": 150
+  },
+  "LEMO01": {
+    "count": 8,
+    "qty": 50
+  },
+  "LENO02": {
+    "count": 4,
+    "qty": 10
+  },
+  "LENO03": {
+    "count": 3,
+    "qty": 10
+  },
+  "LERO03": {
+    "count": 142,
+    "qty": 1210
+  },
+  "LETO02": {
+    "count": 171,
+    "qty": 1050
+  },
+  "LEUI06": {
+    "count": 29,
+    "qty": 10
+  },
+  "LEUI09": {
+    "count": 39,
+    "qty": 10
+  },
+  "LEVE01": {
+    "count": 41,
+    "qty": 20
+  },
+  "LEVO02": {
+    "count": 44,
+    "qty": 20
+  },
+  "LEVO14": {
+    "count": 139,
+    "qty": 1730
+  },
+  "LEVO18": {
+    "count": 973,
+    "qty": 5580
+  },
+  "LEVO25": {
+    "count": 141,
+    "qty": 300
+  },
+  "LEVO48": {
+    "count": 13,
+    "qty": 110
+  },
+  "LEXO03": {
+    "count": 170,
+    "qty": 1580
+  },
+  "LICO02": {
+    "count": 1,
+    "qty": 10
+  },
+  "LIDE02": {
+    "count": 21,
+    "qty": 10
+  },
+  "LIDE05": {
+    "count": 24,
+    "qty": 10
+  },
+  "LIDI01": {
+    "count": 127,
+    "qty": 40
+  },
+  "LIDI02": {
+    "count": 105,
+    "qty": 40
+  },
+  "LINO04": {
+    "count": 519,
+    "qty": 3380
+  },
+  "LITO05": {
+    "count": 23,
+    "qty": 380
+  },
+  "LIVO99": {
+    "count": 3,
+    "qty": 30
+  },
+  "LONO14": {
+    "count": 5,
+    "qty": 40
+  },
+  "LOPO31": {
+    "count": 136,
+    "qty": 620
+  },
+  "LORO16": {
+    "count": 598,
+    "qty": 5330
+  },
+  "LORO17": {
+    "count": 40,
+    "qty": 20
+  },
+  "LOSO07": {
+    "count": 2247,
+    "qty": 15600
+  },
+  "LR-I07": {
+    "count": 54,
+    "qty": 20
+  },
+  "LYNO00": {
+    "count": 1,
+    "qty": 30
+  },
+  "MADO01": {
+    "count": 157,
+    "qty": 1400
+  },
+  "MARI01": {
+    "count": 6,
+    "qty": 10
+  },
+  "MARI02": {
+    "count": 13,
+    "qty": 10
+  },
+  "MAVO00": {
+    "count": 9,
+    "qty": 130
+  },
+  "MBZO00": {
+    "count": 2,
+    "qty": 20
+  },
+  "MEDO05": {
+    "count": 419,
+    "qty": 2730
+  },
+  "MEDO10": {
+    "count": 11,
+    "qty": 70
+  },
+  "MEDO16": {
+    "count": 1245,
+    "qty": 8730
+  },
+  "MEFO04": {
+    "count": 59,
+    "qty": 200
+  },
+  "MEGO02": {
+    "count": 37,
+    "qty": 20
+  },
+  "MELO11": {
+    "count": 54,
+    "qty": 320
+  },
+  "MELO24": {
+    "count": 3,
+    "qty": 20
+  },
+  "MEMO01": {
+    "count": 41,
+    "qty": 410
+  },
+  "MEMO05": {
+    "count": 193,
+    "qty": 100
+  },
+  "MEPI01": {
+    "count": 1,
+    "qty": 10
+  },
+  "MEPO06": {
+    "count": 24,
+    "qty": 240
+  },
+  "MEPO07": {
+    "count": 2,
+    "qty": 10
+  },
+  "MESE01": {
+    "count": 2,
+    "qty": 20
+  },
+  "MESO02": {
+    "count": 359,
+    "qty": 2620
+  },
+  "MESO14": {
+    "count": 5,
+    "qty": 130
+  },
+  "METE12": {
+    "count": 49,
+    "qty": 20
+  },
+  "METI15": {
+    "count": 76,
+    "qty": 20
+  },
+  "METO20": {
+    "count": 282,
+    "qty": 2790
+  },
+  "METO26": {
+    "count": 1569,
+    "qty": 20690
+  },
+  "METO45": {
+    "count": 13,
+    "qty": 50
+  },
+  "METO57": {
+    "count": 1613,
+    "qty": 16730
+  },
+  "METO61": {
+    "count": 432,
+    "qty": 6450
+  },
+  "METO71": {
+    "count": 11,
+    "qty": 160
+  },
+  "METO76": {
+    "count": 647,
+    "qty": 8200
+  },
+  "METO79": {
+    "count": 319,
+    "qty": 6400
+  },
+  "MEXO02": {
+    "count": 39,
+    "qty": 470
+  },
+  "MGOO01": {
+    "count": 1243,
+    "qty": 16600
+  },
+  "MICO03": {
+    "count": 1,
+    "qty": 10
+  },
+  "MIDO02": {
+    "count": 55,
+    "qty": 660
+  },
+  "MIFO00": {
+    "count": 1,
+    "qty": 10
+  },
+  "MINO97": {
+    "count": 14,
+    "qty": 90
+  },
+  "MIRO15": {
+    "count": 101,
+    "qty": 620
+  },
+  "MIYO01": {
+    "count": 22,
+    "qty": 350
+  },
+  "MIYO02": {
+    "count": 17,
+    "qty": 220
+  },
+  "MMRI99": {
+    "count": 41,
+    "qty": 10
+  },
+  "MODO03": {
+    "count": 51,
+    "qty": 260
+  },
+  "MOME04": {
+    "count": 120,
+    "qty": 50
+  },
+  "MONO04": {
+    "count": 19,
+    "qty": 130
+  },
+  "MONO11": {
+    "count": 6,
+    "qty": 40
+  },
+  "MONO22": {
+    "count": 18,
+    "qty": 110
+  },
+  "MORI70": {
+    "count": 1,
+    "qty": 10
+  },
+  "MORO72": {
+    "count": 11,
+    "qty": 60
+  },
+  "MOSO03": {
+    "count": 886,
+    "qty": 10500
+  },
+  "MOTO04": {
+    "count": 380,
+    "qty": 3650
+  },
+  "MOTO10": {
+    "count": 118,
+    "qty": 30
+  },
+  "MOXO02": {
+    "count": 3,
+    "qty": 10
+  },
+  "MOXOD0": {
+    "count": 3,
+    "qty": 10
+  },
+  "MTXO01": {
+    "count": 439,
+    "qty": 1630
+  },
+  "MUCO08": {
+    "count": 352,
+    "qty": 3290
+  },
+  "MYCE02": {
+    "count": 12,
+    "qty": 10
+  },
+  "MYCE07": {
+    "count": 403,
+    "qty": 140
+  },
+  "N09E00": {
+    "count": 218,
+    "qty": 70
+  },
+  "N09I00": {
+    "count": 5,
+    "qty": 10
+  },
+  "N09I16": {
+    "count": 215,
+    "qty": 50
+  },
+  "N09I22": {
+    "count": 3253,
+    "qty": 800
+  },
+  "N09I33": {
+    "count": 5,
+    "qty": 10
+  },
+  "N09I35": {
+    "count": 4459,
+    "qty": 1020
+  },
+  "N09I36": {
+    "count": 74,
+    "qty": 10
+  },
+  "N09I43": {
+    "count": 181,
+    "qty": 20
+  },
+  "N45I07": {
+    "count": 2,
+    "qty": 10
+  },
+  "NALI01": {
+    "count": 8,
+    "qty": 10
+  },
+  "NALO07": {
+    "count": 1,
+    "qty": 10
+  },
+  "NEMO00": {
+    "count": 2,
+    "qty": 10
+  },
+  "NEOE00": {
+    "count": 417,
+    "qty": 110
+  },
+  "NEOI04": {
+    "count": 38,
+    "qty": 40
+  },
+  "NICE05": {
+    "count": 3,
+    "qty": 20
+  },
+  "NICO08": {
+    "count": 231,
+    "qty": 2960
+  },
+  "NICO13": {
+    "count": 9,
+    "qty": 220
+  },
+  "NICO20": {
+    "count": 11,
+    "qty": 10
+  },
+  "NINO01": {
+    "count": 7,
+    "qty": 90
+  },
+  "NIVI02": {
+    "count": 9,
+    "qty": 10
+  },
+  "NIVID0": {
+    "count": 4,
+    "qty": 0
+  },
+  "NOLO00": {
+    "count": 119,
+    "qty": 1160
+  },
+  "NOLO01": {
+    "count": 255,
+    "qty": 1580
+  },
+  "NORI05": {
+    "count": 1,
+    "qty": 10
+  },
+  "NORO03": {
+    "count": 1255,
+    "qty": 8370
+  },
+  "NOVI00": {
+    "count": 16,
+    "qty": 10
+  },
+  "NOVO00": {
+    "count": 67,
+    "qty": 400
+  },
+  "NTGO00": {
+    "count": 143,
+    "qty": 920
+  },
+  "NYSO00": {
+    "count": 9,
+    "qty": 90
+  },
+  "OCTI01": {
+    "count": 1,
+    "qty": 10
+  },
+  "ODEO00": {
+    "count": 4,
+    "qty": 30
+  },
+  "OESE05": {
+    "count": 22,
+    "qty": 10
+  },
+  "OFLE01": {
+    "count": 17,
+    "qty": 10
+  },
+  "OLAO23": {
+    "count": 52,
+    "qty": 760
+  },
+  "OLMO10": {
+    "count": 357,
+    "qty": 2260
+  },
+  "OMNI01": {
+    "count": 65,
+    "qty": 20
+  },
+  "ONSE00": {
+    "count": 67,
+    "qty": 20
+  },
+  "OSEO03": {
+    "count": 5,
+    "qty": 10
+  },
+  "OSIO80": {
+    "count": 1,
+    "qty": 10
+  },
+  "OSIO99": {
+    "count": 31,
+    "qty": 150
+  },
+  "OTIO00": {
+    "count": 289,
+    "qty": 3180
+  },
+  "OXAI14": {
+    "count": 19,
+    "qty": 10
+  },
+  "OXCO00": {
+    "count": 33,
+    "qty": 470
+  },
+  "OXEO04": {
+    "count": 549,
+    "qty": 4310
+  },
+  "OXOO03": {
+    "count": 226,
+    "qty": 1670
+  },
+  "OXYE99": {
+    "count": 7,
+    "qty": 10
+  },
+  "OXYI03": {
+    "count": 1,
+    "qty": 10
+  },
+  "OXYO00": {
+    "count": 280,
+    "qty": 1790
+  },
+  "PACI11": {
+    "count": 35,
+    "qty": 10
+  },
+  "PACI18": {
+    "count": 11,
+    "qty": 10
+  },
+  "PALI00": {
+    "count": 11,
+    "qty": 10
+  },
+  "PALI02": {
+    "count": 4,
+    "qty": 10
+  },
+  "PALO04": {
+    "count": 8,
+    "qty": 50
+  },
+  "PANI06": {
+    "count": 18,
+    "qty": 10
+  },
+  "PANO43": {
+    "count": 473,
+    "qty": 6120
+  },
+  "PANO50": {
+    "count": 459,
+    "qty": 2830
+  },
+  "PANO55": {
+    "count": 2362,
+    "qty": 12860
+  },
+  "PARE04": {
+    "count": 11,
+    "qty": 10
+  },
+  "PARI04": {
+    "count": 12,
+    "qty": 10
+  },
+  "PARI05": {
+    "count": 3,
+    "qty": 10
+  },
+  "PARI97": {
+    "count": 6,
+    "qty": 10
+  },
+  "PATE00": {
+    "count": 473,
+    "qty": 130
+  },
+  "PATI90": {
+    "count": 1,
+    "qty": 10
+  },
+  "PEMI02": {
+    "count": 20,
+    "qty": 10
+  },
+  "PEMI04": {
+    "count": 20,
+    "qty": 10
+  },
+  "PENO00": {
+    "count": 765,
+    "qty": 7380
+  },
+  "PENO11": {
+    "count": 228,
+    "qty": 2520
+  },
+  "PERE96": {
+    "count": 29,
+    "qty": 10
+  },
+  "PERI05": {
+    "count": 4,
+    "qty": 10
+  },
+  "PERO12": {
+    "count": 456,
+    "qty": 5330
+  },
+  "PERO34": {
+    "count": 11,
+    "qty": 80
+  },
+  "PHEI98": {
+    "count": 14,
+    "qty": 10
+  },
+  "PHEO02": {
+    "count": 253,
+    "qty": 1470
+  },
+  "PHEO09": {
+    "count": 4,
+    "qty": 100
+  },
+  "PHEO13": {
+    "count": 175,
+    "qty": 1040
+  },
+  "PILE99": {
+    "count": 4,
+    "qty": 10
+  },
+  "PIME01": {
+    "count": 44,
+    "qty": 20
+  },
+  "PIOO01": {
+    "count": 14,
+    "qty": 90
+  },
+  "PIOO25": {
+    "count": 320,
+    "qty": 1760
+  },
+  "PIRE01": {
+    "count": 253,
+    "qty": 70
+  },
+  "PIRO07": {
+    "count": 450,
+    "qty": 3170
+  },
+  "PITO00": {
+    "count": 1501,
+    "qty": 9460
+  },
+  "PITO03": {
+    "count": 412,
+    "qty": 2440
+  },
+  "PITO07": {
+    "count": 178,
+    "qty": 990
+  },
+  "PLAO04": {
+    "count": 687,
+    "qty": 4680
+  },
+  "PNEI02": {
+    "count": 2,
+    "qty": 10
+  },
+  "PNEI99": {
+    "count": 4,
+    "qty": 10
+  },
+  "POLE03": {
+    "count": 6,
+    "qty": 20
+  },
+  "POSI90": {
+    "count": 60,
+    "qty": 30
+  },
+  "POVE01": {
+    "count": 6,
+    "qty": 10
+  },
+  "PRAO21": {
+    "count": 54,
+    "qty": 630
+  },
+  "PREE01": {
+    "count": 34,
+    "qty": 10
+  },
+  "PREO00": {
+    "count": 1237,
+    "qty": 6470
+  },
+  "PREO34": {
+    "count": 117,
+    "qty": 1020
+  },
+  "PRII05": {
+    "count": 187,
+    "qty": 30
+  },
+  "PRIO25": {
+    "count": 79,
+    "qty": 610
+  },
+  "PRIO26": {
+    "count": 190,
+    "qty": 2170
+  },
+  "PROO20": {
+    "count": 36,
+    "qty": 330
+  },
+  "PROO37": {
+    "count": 24,
+    "qty": 290
+  },
+  "PROO38": {
+    "count": 4,
+    "qty": 30
+  },
+  "PROO50": {
+    "count": 137,
+    "qty": 500
+  },
+  "PROO55": {
+    "count": 5,
+    "qty": 20
+  },
+  "PRPI02": {
+    "count": 258,
+    "qty": 70
+  },
+  "PRSO00": {
+    "count": 109,
+    "qty": 730
+  },
+  "PRSO80": {
+    "count": 1,
+    "qty": 10
+  },
+  "PRUO99": {
+    "count": 6,
+    "qty": 20
+  },
+  "PSYO00": {
+    "count": 125,
+    "qty": 810
+  },
+  "PULE10": {
+    "count": 10,
+    "qty": 10
+  },
+  "PYRO05": {
+    "count": 10,
+    "qty": 210
+  },
+  "PYRO07": {
+    "count": 121,
+    "qty": 750
+  },
+  "PZAO02": {
+    "count": 11,
+    "qty": 120
+  },
+  "QUEO15": {
+    "count": 681,
+    "qty": 5710
+  },
+  "QUEO46": {
+    "count": 105,
+    "qty": 1040
+  },
+  "RABO03": {
+    "count": 468,
+    "qty": 3100
+  },
+  "RABO04": {
+    "count": 77,
+    "qty": 500
+  },
+  "RACO00": {
+    "count": 29,
+    "qty": 70
+  },
+  "RALO04": {
+    "count": 57,
+    "qty": 410
+  },
+  "RANO02": {
+    "count": 308,
+    "qty": 1880
+  },
+  "RANO07": {
+    "count": 4,
+    "qty": 50
+  },
+  "RASO01": {
+    "count": 95,
+    "qty": 630
+  },
+  "RAVI90": {
+    "count": 8,
+    "qty": 10
+  },
+  "REGO00": {
+    "count": 9,
+    "qty": 80
+  },
+  "RELE00": {
+    "count": 119,
+    "qty": 30
+  },
+  "REMI00": {
+    "count": 9,
+    "qty": 10
+  },
+  "RENO05": {
+    "count": 118,
+    "qty": 780
+  },
+  "REPE01": {
+    "count": 61,
+    "qty": 20
+  },
+  "REPO09": {
+    "count": 128,
+    "qty": 2180
+  },
+  "REVO00": {
+    "count": 3,
+    "qty": 20
+  },
+  "RHEE11": {
+    "count": 514,
+    "qty": 130
+  },
+  "RIBO04": {
+    "count": 3,
+    "qty": 40
+  },
+  "RIFO22": {
+    "count": 13,
+    "qty": 90
+  },
+  "RIFO23": {
+    "count": 14,
+    "qty": 240
+  },
+  "RIFO27": {
+    "count": 29,
+    "qty": 220
+  },
+  "RI-I99": {
+    "count": 2,
+    "qty": 10
+  },
+  "RILI00": {
+    "count": 5,
+    "qty": 10
+  },
+  "RINE02": {
+    "count": 116,
+    "qty": 50
+  },
+  "RISI03": {
+    "count": 13,
+    "qty": 10
+  },
+  "RISI04": {
+    "count": 3,
+    "qty": 10
+  },
+  "RISO06": {
+    "count": 34,
+    "qty": 10
+  },
+  "RISO28": {
+    "count": 166,
+    "qty": 1630
+  },
+  "RITI01": {
+    "count": 3,
+    "qty": 10
+  },
+  "RITI03": {
+    "count": 1,
+    "qty": 10
+  },
+  "RITO00": {
+    "count": 73,
+    "qty": 610
+  },
+  "RIVO00": {
+    "count": 246,
+    "qty": 1600
+  },
+  "RIVO02": {
+    "count": 468,
+    "qty": 3290
+  },
+  "RIVO07": {
+    "count": 153,
+    "qty": 900
+  },
+  "RIVO11": {
+    "count": 11,
+    "qty": 80
+  },
+  "ROAO00": {
+    "count": 65,
+    "qty": 840
+  },
+  "ROCI03": {
+    "count": 302,
+    "qty": 60
+  },
+  "ROCI15": {
+    "count": 33,
+    "qty": 10
+  },
+  "ROCO07": {
+    "count": 1014,
+    "qty": 6400
+  },
+  "ROHO07": {
+    "count": 83,
+    "qty": 900
+  },
+  "ROMI00": {
+    "count": 14,
+    "qty": 10
+  },
+  "ROSO00": {
+    "count": 1354,
+    "qty": 8190
+  },
+  "ROSO19": {
+    "count": 116,
+    "qty": 760
+  },
+  "ROSO24": {
+    "count": 3,
+    "qty": 30
+  },
+  "ROTO02": {
+    "count": 11,
+    "qty": 10
+  },
+  "RSVI98": {
+    "count": 1,
+    "qty": 10
+  },
+  "RYTO04": {
+    "count": 60,
+    "qty": 700
+  },
+  "SACO01": {
+    "count": 147,
+    "qty": 1040
+  },
+  "SALE04": {
+    "count": 2,
+    "qty": 10
+  },
+  "SALE07": {
+    "count": 40,
+    "qty": 20
+  },
+  "SALO11": {
+    "count": 344,
+    "qty": 3530
+  },
+  "SANO07": {
+    "count": 30,
+    "qty": 230
+  },
+  "SECO03": {
+    "count": 124,
+    "qty": 810
+  },
+  "SECO05": {
+    "count": 324,
+    "qty": 90
+  },
+  "SEMI00": {
+    "count": 162,
+    "qty": 50
+  },
+  "SEMI97": {
+    "count": 4,
+    "qty": 10
+  },
+  "SEMI98": {
+    "count": 14,
+    "qty": 10
+  },
+  "SEMO00": {
+    "count": 1,
+    "qty": 10
+  },
+  "SEMO01": {
+    "count": 5,
+    "qty": 20
+  },
+  "SEMO02": {
+    "count": 12,
+    "qty": 20
+  },
+  "SENO00": {
+    "count": 2040,
+    "qty": 24210
+  },
+  "SERO05": {
+    "count": 170,
+    "qty": 1880
+  },
+  "SERO27": {
+    "count": 131,
+    "qty": 770
+  },
+  "SEVO99": {
+    "count": 3,
+    "qty": 70
+  },
+  "SILE08": {
+    "count": 72,
+    "qty": 20
+  },
+  "SILE18": {
+    "count": 162,
+    "qty": 50
+  },
+  "SILO42": {
+    "count": 1232,
+    "qty": 7340
+  },
+  "SILO48": {
+    "count": 537,
+    "qty": 7050
+  },
+  "SIME00": {
+    "count": 42,
+    "qty": 20
+  },
+  "SINE04": {
+    "count": 30,
+    "qty": 10
+  },
+  "SINE06": {
+    "count": 364,
+    "qty": 90
+  },
+  "SITO00": {
+    "count": 145,
+    "qty": 910
+  },
+  "SITO02": {
+    "count": 24,
+    "qty": 160
+  },
+  "SITO05": {
+    "count": 81,
+    "qty": 860
+  },
+  "SMOI02": {
+    "count": 5,
+    "qty": 10
+  },
+  "SMOI04": {
+    "count": 1,
+    "qty": 10
+  },
+  "SODI07": {
+    "count": 27,
+    "qty": 20
+  },
+  "SOLI13": {
+    "count": 33,
+    "qty": 10
+  },
+  "SOLO09": {
+    "count": 412,
+    "qty": 1700
+  },
+  "SOLO11": {
+    "count": 1100,
+    "qty": 9800
+  },
+  "SOLO17": {
+    "count": 205,
+    "qty": 1200
+  },
+  "SOMI07": {
+    "count": 3,
+    "qty": 10
+  },
+  "SORO13": {
+    "count": 4,
+    "qty": 60
+  },
+  "SPHO02": {
+    "count": 2,
+    "qty": 50
+  },
+  "SPIE00": {
+    "count": 87,
+    "qty": 30
+  },
+  "SPIO08": {
+    "count": 447,
+    "qty": 3060
+  },
+  "STEO08": {
+    "count": 10,
+    "qty": 190
+  },
+  "SUCO04": {
+    "count": 24,
+    "qty": 250
+  },
+  "SUGI01": {
+    "count": 4,
+    "qty": 10
+  },
+  "SULO24": {
+    "count": 17,
+    "qty": 130
+  },
+  "SUNO00": {
+    "count": 1,
+    "qty": 20
+  },
+  "SWEO00": {
+    "count": 664,
+    "qty": 5160
+  },
+  "SYME00": {
+    "count": 103,
+    "qty": 30
+  },
+  "SYME01": {
+    "count": 4,
+    "qty": 10
+  },
+  "SYSE01": {
+    "count": 23,
+    "qty": 120
+  },
+  "TADO06": {
+    "count": 8,
+    "qty": 30
+  },
+  "TADO07": {
+    "count": 51,
+    "qty": 410
+  },
+  "TADO18": {
+    "count": 2,
+    "qty": 10
+  },
+  "TAMO11": {
+    "count": 249,
+    "qty": 1730
+  },
+  "TAMO12": {
+    "count": 345,
+    "qty": 2270
+  },
+  "TASO00": {
+    "count": 1,
+    "qty": 30
+  },
+  "TASO01": {
+    "count": 1,
+    "qty": 20
+  },
+  "TEGO08": {
+    "count": 38,
+    "qty": 640
+  },
+  "TEMO00": {
+    "count": 4,
+    "qty": 20
+  },
+  "TEMO01": {
+    "count": 3,
+    "qty": 20
+  },
+  "TEMO06": {
+    "count": 7,
+    "qty": 50
+  },
+  "TENO39": {
+    "count": 222,
+    "qty": 1620
+  },
+  "TEOO00": {
+    "count": 268,
+    "qty": 1730
+  },
+  "TERI01": {
+    "count": 9,
+    "qty": 10
+  },
+  "TESI10": {
+    "count": 96,
+    "qty": 30
+  },
+  "THAO01": {
+    "count": 8,
+    "qty": 70
+  },
+  "THEO16": {
+    "count": 177,
+    "qty": 1360
+  },
+  "THYO01": {
+    "count": 307,
+    "qty": 1870
+  },
+  "TICO03": {
+    "count": 86,
+    "qty": 830
+  },
+  "TICO11": {
+    "count": 71,
+    "qty": 820
+  },
+  "TILI01": {
+    "count": 15,
+    "qty": 10
+  },
+  "TIME12": {
+    "count": 100,
+    "qty": 30
+  },
+  "TIOE01": {
+    "count": 11,
+    "qty": 10
+  },
+  "TIRI00": {
+    "count": 1,
+    "qty": 10
+  },
+  "TIRI98": {
+    "count": 10,
+    "qty": 10
+  },
+  "TIRI99": {
+    "count": 35,
+    "qty": 10
+  },
+  "TIZO03": {
+    "count": 5,
+    "qty": 30
+  },
+  "TOCI00": {
+    "count": 64,
+    "qty": 30
+  },
+  "TOCI01": {
+    "count": 41,
+    "qty": 30
+  },
+  "TOFO05": {
+    "count": 60,
+    "qty": 360
+  },
+  "TONO03": {
+    "count": 120,
+    "qty": 780
+  },
+  "TOPE03": {
+    "count": 82,
+    "qty": 40
+  },
+  "TOPO00": {
+    "count": 90,
+    "qty": 1200
+  },
+  "TOPO12": {
+    "count": 38,
+    "qty": 550
+  },
+  "TOPO19": {
+    "count": 19,
+    "qty": 200
+  },
+  "TORO00": {
+    "count": 171,
+    "qty": 1050
+  },
+  "TOVO00": {
+    "count": 5,
+    "qty": 20
+  },
+  "TRAI01": {
+    "count": 2,
+    "qty": 10
+  },
+  "TRAI14": {
+    "count": 48,
+    "qty": 20
+  },
+  "TRAI20": {
+    "count": 8,
+    "qty": 10
+  },
+  "TRAO17": {
+    "count": 78,
+    "qty": 930
+  },
+  "TRAO29": {
+    "count": 1280,
+    "qty": 12130
+  },
+  "TREE01": {
+    "count": 129,
+    "qty": 30
+  },
+  "TRII04": {
+    "count": 331,
+    "qty": 120
+  },
+  "TRII16": {
+    "count": 8,
+    "qty": 10
+  },
+  "TRIO35": {
+    "count": 263,
+    "qty": 2830
+  },
+  "TRIO37": {
+    "count": 451,
+    "qty": 1690
+  },
+  "TRNI02": {
+    "count": 11,
+    "qty": 10
+  },
+  "TRNI04": {
+    "count": 8,
+    "qty": 10
+  },
+  "TRNO04": {
+    "count": 337,
+    "qty": 2200
+  },
+  "TROE02": {
+    "count": 39,
+    "qty": 20
+  },
+  "TT1I00": {
+    "count": 5,
+    "qty": 10
+  },
+  "TT2I00": {
+    "count": 4,
+    "qty": 10
+  },
+  "TT5I00": {
+    "count": 27,
+    "qty": 20
+  },
+  "TT-I92": {
+    "count": 6,
+    "qty": 10
+  },
+  "UFUO00": {
+    "count": 6,
+    "qty": 140
+  },
+  "UMEE01": {
+    "count": 278,
+    "qty": 70
+  },
+  "UMEE02": {
+    "count": 19,
+    "qty": 10
+  },
+  "UNIO04": {
+    "count": 171,
+    "qty": 1160
+  },
+  "UPAO00": {
+    "count": 64,
+    "qty": 370
+  },
+  "UREE05": {
+    "count": 50,
+    "qty": 20
+  },
+  "UREE99": {
+    "count": 91,
+    "qty": 40
+  },
+  "UREO03": {
+    "count": 297,
+    "qty": 3180
+  },
+  "URIO25": {
+    "count": 309,
+    "qty": 1530
+  },
+  "UROI07": {
+    "count": 1,
+    "qty": 10
+  },
+  "UROO03": {
+    "count": 72,
+    "qty": 600
+  },
+  "URSO05": {
+    "count": 157,
+    "qty": 1670
+  },
+  "VADO99": {
+    "count": 2,
+    "qty": 20
+  },
+  "VALO05": {
+    "count": 64,
+    "qty": 60
+  },
+  "VALO29": {
+    "count": 411,
+    "qty": 2430
+  },
+  "VALO38": {
+    "count": 24,
+    "qty": 130
+  },
+  "VALO46": {
+    "count": 1015,
+    "qty": 6860
+  },
+  "VARI99": {
+    "count": 27,
+    "qty": 10
+  },
+  "VARO01": {
+    "count": 15,
+    "qty": 110
+  },
+  "VCBI03": {
+    "count": 2178,
+    "qty": 480
+  },
+  "VENI13": {
+    "count": 253,
+    "qty": 40
+  },
+  "VENO10": {
+    "count": 66,
+    "qty": 440
+  },
+  "VENO11": {
+    "count": 45,
+    "qty": 360
+  },
+  "VERI03": {
+    "count": 11,
+    "qty": 10
+  },
+  "VERO04": {
+    "count": 67,
+    "qty": 790
+  },
+  "VIAO08": {
+    "count": 3,
+    "qty": 10
+  },
+  "VIAO27": {
+    "count": 95,
+    "qty": 1930
+  },
+  "VIAO34": {
+    "count": 17,
+    "qty": 730
+  },
+  "VIDI01": {
+    "count": 46,
+    "qty": 10
+  },
+  "VILO01": {
+    "count": 940,
+    "qty": 10860
+  },
+  "VIMO01": {
+    "count": 27,
+    "qty": 240
+  },
+  "VINO00": {
+    "count": 1,
+    "qty": 10
+  },
+  "VINO03": {
+    "count": 7,
+    "qty": 20
+  },
+  "VITI01": {
+    "count": 52,
+    "qty": 40
+  },
+  "VITO11": {
+    "count": 1414,
+    "qty": 13900
+  },
+  "VOCI00": {
+    "count": 5,
+    "qty": 10
+  },
+  "VOLE27": {
+    "count": 21,
+    "qty": 20
+  },
+  "VOLO02": {
+    "count": 336,
+    "qty": 1890
+  },
+  "VONO00": {
+    "count": 1,
+    "qty": 10
+  },
+  "VOSO00": {
+    "count": 1,
+    "qty": 10
+  },
+  "WARO08": {
+    "count": 90,
+    "qty": 280
+  },
+  "XIGO00": {
+    "count": 148,
+    "qty": 1010
+  },
+  "XOCOD0": {
+    "count": 4,
+    "qty": 10
+  },
+  "XYLE04": {
+    "count": 162,
+    "qty": 50
+  },
+  "ZARO03": {
+    "count": 101,
+    "qty": 540
+  },
+  "ZINE00": {
+    "count": 91,
+    "qty": 30
+  },
+  "ZINO06": {
+    "count": 27,
+    "qty": 460
+  },
+  "ZITO05": {
+    "count": 3,
+    "qty": 10
+  },
+  "ZITO06": {
+    "count": 43,
+    "qty": 50
+  },
+  "ZOLI00": {
+    "count": 9,
+    "qty": 10
+  },
+  "ZOLI06": {
+    "count": 1,
+    "qty": 10
+  },
+  "ZOLO07": {
+    "count": 199,
+    "qty": 1960
+  },
+  "ZOLO98": {
+    "count": 3,
+    "qty": 20
+  },
+  "ZOLO99": {
+    "count": 10,
+    "qty": 70
+  },
+  "ZOSI01": {
+    "count": 9,
+    "qty": 10
+  },
+  "ZOVO11": {
+    "count": 45,
+    "qty": 280
+  }
+}
