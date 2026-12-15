@@ -10,7 +10,26 @@
     <style>
         :root { --base-size: 32px; }
         [v-cloak] { display: none !important; }
-        body { background-color: #f1f5f9; font-size: var(--base-size); transition: font-size 0.2s; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1e293b; }
+        body { background: radial-gradient(ellipse at top, #173b35 0%, #0d2927 48%, #091d25 100%); font-size: var(--base-size); transition: font-size 0.2s; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #f8fafc; overflow-x: hidden; }
+        body::before { content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.18; background-image: radial-gradient(#fff 1px,transparent 1px),radial-gradient(#d1fae5 1px,transparent 1px); background-size: 72px 72px, 113px 113px; background-position: 0 0, 35px 48px; }
+        #app { position:relative; z-index:1; }
+        .christmas-snow { position:fixed; inset:0; pointer-events:none; z-index:80; overflow:hidden; }
+        .snowflake { position:absolute; top:-12vh; color:#fff; opacity:.9; text-shadow:0 0 8px rgba(255,255,255,.8); animation:snow-fall linear infinite; user-select:none; }
+        @keyframes snow-fall { to { transform:translate3d(35px,112vh,0) rotate(360deg); } }
+        .santa-flight { position:fixed; top:110px; left:-280px; z-index:70; pointer-events:none; font-size:clamp(28px,4vw,54px); white-space:nowrap; filter:drop-shadow(0 4px 8px #0008); animation:santa-cross 24s linear infinite; }
+        @keyframes santa-cross { 0% { transform:translateX(-10vw) translateY(0) scaleX(1); } 45% { transform:translateX(55vw) translateY(-24px) scaleX(1); } 50% { transform:translateX(60vw) translateY(-24px) scaleX(-1); } 95% { transform:translateX(-5vw) translateY(8px) scaleX(-1); } 100% { transform:translateX(-10vw) translateY(0) scaleX(1); } }
+        .christmas-lights { height:9px; background:repeating-linear-gradient(90deg,#dc2626 0 14px,#facc15 14px 28px,#16a34a 28px 42px,#e0f2fe 42px 56px); border-radius:0 0 12px 12px; box-shadow:0 3px 12px #0005; margin-bottom:12px; }
+        .christmas-header { background:linear-gradient(135deg,rgba(255,255,255,.97),rgba(236,253,245,.96)) !important; border:2px solid #d6b56d !important; box-shadow:0 12px 30px #02061755, inset 0 0 0 3px #fff !important; }
+        .nav-card { background:linear-gradient(145deg,#fff 0%,#f0fdf4 100%); border-radius:1.25rem; padding:1rem; display:flex; align-items:center; gap:1rem; border:1px solid #d6b56d; cursor:pointer; transition:transform .2s,box-shadow .2s; box-shadow:0 5px 14px #02061725; }
+        .nav-card:hover { transform:translateY(-4px); border-color:#dc2626; box-shadow:0 12px 22px #02061745; }
+        .nav-card span { color:#173b35; font-weight:800; font-size:.9em; }
+        .icon-box { width:3.5rem; height:3.5rem; border-radius:1rem; display:flex; align-items:center; justify-content:center; font-size:1.5rem; flex-shrink:0; box-shadow:inset 0 0 0 1px #ffffffaa; }
+        .marquee-container { height:95px; background:linear-gradient(90deg,#7f1d1d,#991b1b,#7f1d1d); border-bottom:5px solid #d6b56d; display:flex; align-items:center; overflow:hidden; z-index:50; width:100%; }
+        .marquee-text { font-size:2.2rem; font-weight:900; color:#fff7ed; width:100%; text-shadow:0 2px 5px #450a0a; }
+        .preset-btn { @apply px-3 py-2 bg-slate-100 rounded-xl text-sm font-bold text-slate-700 hover:bg-blue-500 hover:text-white transition-all border; }
+        .christmas-section-title { color:#fbbf24 !important; text-shadow:0 2px 5px #0008; }
+        .christmas-footer { border-color:#d6b56d !important; }
+        @media (prefers-reduced-motion: reduce) { .snowflake,.santa-flight { animation:none !important; } }
         .marquee-container { height: 95px; background: #fff7ed; border-bottom: 5px solid #fbbf24; display: flex; align-items: center; overflow: hidden; z-index: 50; width: 100%; }
         .marquee-text { font-size: 2.2rem; font-weight: 900; color: #92400e; width: 100%; }
         .responsive-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.75rem; }
@@ -25,7 +44,19 @@
 </head>
 <body @click="unlockVoice">
 
-<div id="app" v-cloak>
+<div class="christmas-snow" aria-hidden="true">
+        <span class="snowflake" style="left:4%;font-size:18px;animation-duration:13s;animation-delay:-4s">❄</span>
+        <span class="snowflake" style="left:13%;font-size:12px;animation-duration:17s;animation-delay:-11s">✦</span>
+        <span class="snowflake" style="left:23%;font-size:22px;animation-duration:19s;animation-delay:-7s">❄</span>
+        <span class="snowflake" style="left:34%;font-size:14px;animation-duration:15s;animation-delay:-2s">❅</span>
+        <span class="snowflake" style="left:46%;font-size:20px;animation-duration:21s;animation-delay:-15s">❄</span>
+        <span class="snowflake" style="left:57%;font-size:13px;animation-duration:16s;animation-delay:-9s">✦</span>
+        <span class="snowflake" style="left:68%;font-size:23px;animation-duration:18s;animation-delay:-5s">❅</span>
+        <span class="snowflake" style="left:79%;font-size:16px;animation-duration:14s;animation-delay:-12s">❄</span>
+        <span class="snowflake" style="left:91%;font-size:21px;animation-duration:20s;animation-delay:-8s">❄</span>
+    </div>
+    <div class="santa-flight" aria-hidden="true">🎅🛷🦌🦌</div>
+    <div id="app" v-cloak>
     <div v-if="notices.length > 0" class="marquee-container sticky top-0 shadow-lg px-4 gap-4">
         <div class="flex-shrink-0 bg-red-600 text-white text-lg px-3 py-1 rounded-md font-black animate-pulse whitespace-nowrap">廣播</div>
         <marquee class="marquee-text flex-grow">
@@ -36,14 +67,14 @@
         </marquee>
     </div>
 
-    <div class="max-w-[1700px] mx-auto py-4 px-6">
-        <header class="flex flex-wrap items-center justify-between mb-6 bg-white p-4 px-6 rounded-[1.5rem] shadow-sm border border-slate-200 gap-4">
+    <div class="max-w-[1700px] mx-auto py-4 px-6"><div class="christmas-lights"></div>
+        <header class="christmas-header flex flex-wrap items-center justify-between mb-6 p-4 px-6 rounded-[1.5rem] shadow-sm gap-4">
             <div class="flex items-center gap-4">
-                <div @click="showAdmin = true" class="bg-blue-600 w-14 h-14 rounded-2xl flex items-center justify-center text-white shadow-lg cursor-pointer hover:scale-110 transition-transform">
+                <div @click="showAdmin = true" class="bg-red-700 w-14 h-14 rounded-2xl flex items-center justify-center text-white shadow-lg cursor-pointer hover:scale-110 transition-transform">
                     <i class="fa-solid fa-hospital-user text-2xl"></i>
                 </div>
                 <div>
-                    <h1 class="font-black text-slate-800 text-2xl tracking-tighter leading-tight">藥劑科管理系統</h1>
+                    <h1 class="font-black text-emerald-950 text-2xl tracking-tighter leading-tight">🎄 藥劑科管理系統</h1>
                     <p class="text-slate-400 text-xs font-bold uppercase tracking-widest leading-none">Feng Yuan Hospital Pharmacy</p>
                 </div>
             </div>
@@ -110,7 +141,7 @@
 
         <div class="space-y-8">
             <section>
-                <h2 class="text-blue-600 font-black text-[0.6em] mb-3 flex items-center gap-3 px-2 italic"><i class="fa-solid fa-gears"></i> 一、行政管理與查詢</h2>
+                <h2 class="christmas-section-title font-black text-[0.6em] mb-3 flex items-center gap-3 px-2 italic"><i class="fa-solid fa-gears"></i> 一、行政管理與查詢</h2>
                 <div class="responsive-grid">
                     <div onclick="window.open('https://amanhung.github.io/schedule/')" class="nav-card">
                         <div class="icon-box bg-indigo-50 text-indigo-600"><i class="fa-solid fa-calendar-check"></i></div>
@@ -156,7 +187,7 @@
                         <span class="text-orange-800">盤點日快樂</span>
                     </div>
 <div onclick="window.open('https://172.16.50.150/')" class="nav-card relative group">
-    <div class="icon-box bg-sky-50 text-sky-600">
+    <div class="icon-box bg-amber-50 text-amber-600">
         <img src="favicon.png" alt="鴻森智慧藥局系統" class="w-6 h-6 object-contain">
     </div>
     <span>鴻森智慧藥局系統</span>
@@ -174,7 +205,7 @@
             </section>
 
             <section>
-                <h2 class="text-emerald-600 font-black text-[0.6em] mb-3 flex items-center gap-3 px-2 italic"><i class="fa-solid fa-graduation-cap"></i> 二、教學與諮詢</h2>
+                <h2 class="christmas-section-title font-black text-[0.6em] mb-3 flex items-center gap-3 px-2 italic"><i class="fa-solid fa-graduation-cap"></i> 二、教學與諮詢</h2>
                 <div class="responsive-grid">
                     <div onclick="window.open('https://amanhung.github.io/handbook/')" class="nav-card">
                         <div class="icon-box bg-indigo-50 text-indigo-600"><i class="fa-solid fa-chalkboard-user"></i></div>
@@ -196,7 +227,7 @@
             </section>
 
             <section>
-                <h2 class="text-rose-600 font-black text-[0.6em] mb-3 flex items-center gap-3 px-2 italic"><i class="fa-solid fa-clipboard-check"></i> 三、品質通報專區</h2>
+                <h2 class="christmas-section-title font-black text-[0.6em] mb-3 flex items-center gap-3 px-2 italic"><i class="fa-solid fa-clipboard-check"></i> 三、品質通報專區</h2>
                 <div class="responsive-grid">
                     <div onclick="window.open('https://tinyurl.com/110fyhmissrx')" class="nav-card">
                         <div class="icon-box bg-rose-50 text-rose-600"><i class="fa-solid fa-circle-question"></i></div>
@@ -210,7 +241,7 @@
             </section>
 
 <section>
-                <h2 class="text-slate-500 font-black text-[0.6em] mb-3 flex items-center gap-3 px-2 italic"><i class="fa-solid fa-ellipsis"></i> 四、其他</h2>
+                <h2 class="christmas-section-title font-black text-[0.6em] mb-3 flex items-center gap-3 px-2 italic"><i class="fa-solid fa-ellipsis"></i> 四、其他</h2>
                 <div class="responsive-grid">
                     <div onclick="window.open('https://fyhpharm1153.github.io/admin/fyhfridge.html')" class="nav-card">
                         <div class="icon-box bg-cyan-50 text-cyan-600"><i class="fa-solid fa-snowflake"></i></div>
@@ -220,7 +251,7 @@
             </section>
         </div>
 
-        <footer class="mt-12 text-center pb-12 border-t border-slate-200 pt-8">
+        <footer class="christmas-footer mt-12 text-center pb-12 border-t pt-8">
             <div class="flex flex-wrap items-center justify-center gap-4">
                 <div class="inline-flex items-center gap-4 bg-white px-6 py-2 rounded-2xl border border-slate-100 shadow-sm text-slate-400">
                     <span class="text-[0.4em] font-black uppercase tracking-widest">總瀏覽人次</span>
